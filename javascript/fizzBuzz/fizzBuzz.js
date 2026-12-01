@@ -27,3 +27,5 @@ count ++;
 
  
 }
+
+fizzbuzz ()
